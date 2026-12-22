@@ -11,7 +11,7 @@ a 77 GHz mmWave evaluation board based on the Texas Instruments **AWR1843AoP**
 | Directory | Contents |
 |---|---|
 | [`docs/`](docs) | User manual and Raspberry Pi adapter guide (EN/ES) |
-| [`mechanical/`](mechanical) | 3D model of the board (STEP) |
+| [`mechanical/`](mechanical) | 3D model of the board (STEP); the PLA lens for level sensing is in [`applications/level_sensing/lens/`](applications/level_sensing/lens) |
 | [`firmware/`](firmware) | Firmware flashing guide; binaries are in [Releases](../../releases) |
 | [`applications/`](applications) | Product applications (level sensing, short range radar, automated parking) |
 
@@ -49,7 +49,9 @@ urad-level-sensing --model AWR --control-port COM8 --data-port COM7 --max-distan
 
 C++ and Arduino reference implementations, plus the performance report, are
 in
-[`applications/level_sensing/`](applications/level_sensing).
+[`applications/level_sensing/`](applications/level_sensing). A
+3D-printable PLA lens (open and closed versions) narrows the field of view
+to about 10° × 10°: see [`applications/level_sensing/lens/`](applications/level_sensing/lens).
 
 ### Short Range Radar
 

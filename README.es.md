@@ -11,7 +11,7 @@ Instruments (antena en el encapsulado).
 | Directorio | Contenido |
 |---|---|
 | [`docs/`](docs) | Manual de usuario y guía del adaptador para Raspberry Pi (EN/ES) |
-| [`mechanical/`](mechanical) | Modelo 3D de la placa (STEP) |
+| [`mechanical/`](mechanical) | Modelo 3D de la placa (STEP); la lente de PLA para level sensing está en [`applications/level_sensing/lens/`](applications/level_sensing/lens) |
 | [`firmware/`](firmware) | Guía de flasheo; los binarios están en [Releases](../../releases) |
 | [`applications/`](applications) | Aplicaciones del producto (level sensing, short range radar, automated parking) |
 
@@ -49,7 +49,10 @@ urad-level-sensing --model AWR --control-port COM8 --data-port COM7 --max-distan
 
 Las implementaciones de referencia en C++ y Arduino, junto con el informe de
 rendimiento, están en
-[`applications/level_sensing/`](applications/level_sensing).
+[`applications/level_sensing/`](applications/level_sensing). Una
+lente de PLA imprimible en 3D (versión abierta y cerrada) reduce el campo
+de visión a unos 10° × 10°: véase [`applications/level_sensing/lens/`](applications/level_sensing/lens)
+(documentación en inglés).
 
 ### Short Range Radar
 
